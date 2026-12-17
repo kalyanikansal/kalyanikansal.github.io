@@ -12,6 +12,4 @@ I am a postdoctoral research associate in [Jack Thorne](https://www.dpmms.cam.ac
 
 I did my undergraduate studies at [Government Medical College, Chandigarh](http://gmch.gov.in/), where I earned a Bachelor of Medicine and Bachelor of Surgery degree (MBBS, equivalent to the American MD degree). Following this, I was a postdoctoral research fellow in Psychiatry at Johns Hopkins University before transitioning to Mathematics.
 
-Email: [kk926@cam.ac.uk](mailto:kk926@cam.ac.uk)
-
 Here is my [CV](https://kalyanikansal.github.io/files/Resume.pdf).
